@@ -1,1 +1,0 @@
-Details about how to use Detrital MC with Pecube will be added later.
